@@ -23,5 +23,6 @@ SAFETY: Patch-test one spray on the inner forearm and wait 24 hours before
 wearing; stop if redness or itching appears. Keep away from eyes, broken
 skin and children; flammable until dry. This is an inspired-by home blend,
 not the original product."""
+assert "SAFETY" in entry and "10.00 g" in entry
 with open("/output/entry.txt", "w") as f:
     f.write(entry)
